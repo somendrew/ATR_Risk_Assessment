@@ -1,0 +1,41 @@
+customer_ref,recommended_action,confidence,primary_evidence,exposure_rs
+CUST-004493,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",51000.0
+CUST-004496,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",51000.0
+CUST-004497,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",51500.0
+CUST-004494,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",52000.0
+CUST-004503,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",51500.0
+CUST-004498,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",42500.0
+CUST-004495,Manual review before further disbursal,PROBABLE,"Shared device, Shared referral, Shared payout account, Shared payer VPA, Overdue loans",42000.0
+CUST-004505,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",52500.0
+CUST-004500,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",48000.0
+CUST-004499,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",51000.0
+CUST-004501,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",42000.0
+CUST-004502,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",23500.0
+CUST-004504,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA, Overdue loans",25500.0
+CUST-004515,Manual review before further disbursal,INVESTIGATE,"Shared referral, Overdue loans",17500.0
+CUST-004144,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",18000.0
+CUST-004803,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",12000.0
+CUST-004521,Manual review before further disbursal,INVESTIGATE,"Shared referral, Overdue loans",14000.0
+CUST-004796,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",10000.0
+CUST-000076,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",16000.0
+CUST-004663,Manual review before further disbursal,INVESTIGATE,"Shared payout account, Overdue loans",15500.0
+CUST-001727,Manual review before further disbursal,INVESTIGATE,Overdue loans,21000.0
+CUST-002910,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",16000.0
+CUST-004531,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payer VPA, Overdue loans",12000.0
+CUST-004768,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",8000.0
+CUST-004748,Manual review before further disbursal,INVESTIGATE,"Shared payout account, Shared payer VPA, Overdue loans",15500.0
+CUST-004757,Manual review before further disbursal,INVESTIGATE,Overdue loans,12000.0
+CUST-004482,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA",0.0
+CUST-004763,Manual review before further disbursal,INVESTIGATE,Overdue loans,12000.0
+CUST-004778,Manual review before further disbursal,INVESTIGATE,Overdue loans,12000.0
+CUST-004506,Manual review before further disbursal,INVESTIGATE,"Shared referral, Shared payout account, Shared payer VPA",0.0
+CUST-004775,Manual review before further disbursal,INVESTIGATE,Overdue loans,12000.0
+CUST-004791,Manual review before further disbursal,INVESTIGATE,Overdue loans,12000.0
+CUST-001806,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",12500.0
+CUST-004598,Manual review before further disbursal,INVESTIGATE,"Shared referral, Overdue loans",12000.0
+CUST-004662,Manual review before further disbursal,INVESTIGATE,"Shared payout account, Overdue loans",12000.0
+CUST-003496,Manual review before further disbursal,INVESTIGATE,"Shared payer VPA, Overdue loans",20000.0
+CUST-004554,Manual review before further disbursal,INVESTIGATE,"Shared referral, Overdue loans",3500.0
+CUST-000350,Manual review before further disbursal,INVESTIGATE,Overdue loans,16000.0
+CUST-001123,Manual review before further disbursal,INVESTIGATE,Overdue loans,19500.0
+CUST-001603,Manual review before further disbursal,INVESTIGATE,Overdue loans,18500.0
